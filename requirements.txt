@@ -1,0 +1,5 @@
+pyrogram
+tgcrypto
+pytonapi
+requests
+python-dotenv
